@@ -9,8 +9,7 @@ USERNAME = os.environ["GITHUB_USERNAME"]
 
 # Configuration
 EXCLUDE_REPOS = {
-    "repo-to-exclude",
-    "another-repo-to-exclude",
+    "Mastemind"
 }
 
 EXCLUDE_LANGUAGES = set()
